@@ -36,7 +36,7 @@ jobs:
 
     - name: Build and copy assets
       run: |
-        tsc -p tsconfig.json
+        npx tsc -p tsconfig.json
         npm run build:docs
         cp src/index.html dist/
         cp -r src/i18n/*.json dist/
